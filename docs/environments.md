@@ -105,7 +105,7 @@ Vercel project **premierhealthrecords-app**, team **Piranha Studios**, root dire
 | Environment | URL |
 |---|---|
 | Production | `https://premierhealthrecords-app.vercel.app` |
-| Dev | `https://premierhealthrecords-app-git-develop-piranha-studios.vercel.app` |
+| Dev | `https://premierhealthrecords-app-git-dev-piranha-studios.vercel.app` (tracks the `dev` branch; behind Vercel SSO) |
 
 Vercel gives every branch a stable `…-git-<branch>-…vercel.app` alias for free, which is
 why the dev site needs no custom domain. Vercel skips a build when a branch points at a
